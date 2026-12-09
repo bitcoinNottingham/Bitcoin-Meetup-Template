@@ -158,7 +158,7 @@ Cover the basics in 15 mins with "The Bitcoin Story" (help us write and improve 
 
 Satoshi Nakamoto, Whitepaper 31st October 2008, open source software peer to peer decentralized monetary network, Genesis block 3rd January 2009 featuring The Times newspaper Headline "Chanceller on the Bring of Second Bank Bailout". 
 
-21 million maximum supply, a bitcoin Miner (or most likely a pool of miners) will create a new block of transactions on average every 10 minutes, the block rewards they receive (a decreasing subsidy currently 6.25 BTC) are how new bitcoins are minted, a difficulty adjustment of the hash rate every two weeks keeps the chain in time. 
+21 million maximum supply, a bitcoin Miner (or most likely a pool of miners) will create a new block of transactions on average every 10 minutes, the block rewards they receive (a decreasing subsidy, 3.125 BTC since the April 2024 halving) are how new bitcoins are minted, a difficulty adjustment of the hash rate every two weeks keeps the chain in time. 
 
 Every 4 years there is a halving of the subsidy until it is zero around the year 2140 and transaction fees become the miners sole income. 
 
